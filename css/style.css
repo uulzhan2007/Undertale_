@@ -175,7 +175,10 @@
     background: rgba(0, 0, 0, 0.5);
     backdrop-filter: blur(10px);
     display: none;
+    background-image: url(https://ct.mob0.com/Fonts/CharacterMap/Light/Wingdings-Character-Map.png);
 }
+
+
 
 .modal_dialog {
     max-width: 500px;
@@ -191,6 +194,7 @@
     border-radius: 4px;
     max-height: 80vh;
     overflow-y: auto;
+
 }
 
 .modal_content form {
@@ -217,6 +221,7 @@
     font-size: 22px;
     text-transform: uppercase;
     color: white;
+    margin-bottom:60px;
 }
 
 .modal_content label, .btn_min {

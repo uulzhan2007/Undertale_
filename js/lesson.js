@@ -52,7 +52,7 @@ const eurInput = document.querySelector("#eur");
 const convertor = (element) => {
     element.addEventListener("input", async () => {
         try {
-            const response = await fetch('../data/convertor.json');
+            const response = await fetch('../data/tsconfig.json');
 
             if (!response.ok) {
                 throw new Error(`Ошибка: ${response.status}`);
@@ -86,3 +86,7 @@ const convertor = (element) => {
         }
     });
 };
+
+convertor(somInput);
+convertor(usdInput);
+convertor(eurInput);
